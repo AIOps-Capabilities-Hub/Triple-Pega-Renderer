@@ -1126,3 +1126,68 @@ body {
     flex: 1 1 120px;
   }
 }
+
+
+/* Keep the vehicle comparison screen inside the available viewport. */
+.vehicle-compare-table-wrapper {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.vehicle-compare-table-wrapper .compare-table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+}
+
+.vehicle-compare-table-wrapper .compare-table th,
+.vehicle-compare-table-wrapper .compare-table td {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+@media (max-width: 760px) {
+  .vehicle-compare-table-wrapper .compare-table .row-label {
+    width: 24%;
+  }
+
+  .vehicle-compare-table-wrapper .compare-table th,
+  .vehicle-compare-table-wrapper .compare-table td {
+    padding: 8px 6px;
+    font-size: 12px;
+    line-height: 1.35;
+  }
+
+  .vehicle-compare-table-wrapper .compare-table .btn {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    min-height: 34px;
+    padding: 5px 4px;
+    border-radius: 6px;
+    font-size: 11px;
+    line-height: 1.2;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 480px) {
+  .vehicle-compare-table-wrapper .compare-table .row-label {
+    width: 26%;
+  }
+
+  .vehicle-compare-table-wrapper .compare-table th,
+  .vehicle-compare-table-wrapper .compare-table td {
+    padding: 6px 4px;
+    font-size: 10px;
+    line-height: 1.3;
+  }
+
+  .vehicle-compare-table-wrapper .compare-table .btn {
+    min-height: 32px;
+    padding: 4px 3px;
+    font-size: 10px;
+  }
+}

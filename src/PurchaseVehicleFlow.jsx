@@ -800,7 +800,7 @@ export default function PurchaseVehicleFlow({ onBack }) {
   };
 
   const renderCompareTable = () => (
-    <div className="compare-table-wrapper">
+    <div className="compare-table-wrapper vehicle-compare-table-wrapper">
       <table className="compare-table">
         <thead>
           <tr>
