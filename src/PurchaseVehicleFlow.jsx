@@ -1,6 +1,8 @@
 import { useState, useCallback, useEffect, useRef } from "react";
 import { DynamicField } from "./DynamicFieldRenderer";
 import { extractFieldsFromView, validateField } from "./DynamicFieldUtils";
+import vehicleComparisonIllustration from "./assets/vehicle-comparison.svg";
+import "./PurchaseVehicleFlow.css";
 
 const TOKEN_URL = import.meta.env.VITE_TOKEN_URL;
 const API_BASE = import.meta.env.VITE_API_BASE;
@@ -1118,7 +1120,21 @@ export default function PurchaseVehicleFlow({ onBack }) {
           {renderCaseBadge()}
 
           <div className="form-container fade-in">
-            <h1>{caseDetails.instructions}</h1>
+            {phase === "FORM2" ? (
+              <div className="vehicle-flow-heading">
+                <h1>{caseDetails.instructions}</h1>
+                <img
+                  className="vehicle-flow-illustration"
+                  src={vehicleComparisonIllustration}
+                  alt="Two vehicles shown side by side for comparison"
+                  width="120"
+                  height="80"
+                  decoding="async"
+                />
+              </div>
+            ) : (
+              <h1>{caseDetails.instructions}</h1>
+            )}
 
             <form onSubmit={submitForm} noValidate>
               {formErrors.length > 0 && (

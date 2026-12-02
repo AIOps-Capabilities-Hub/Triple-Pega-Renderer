@@ -1,0 +1,43 @@
+.vehicle-flow-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-width: 0;
+  margin-bottom: 24px;
+}
+
+.vehicle-flow-heading > h1 {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.vehicle-flow-illustration {
+  display: block;
+  flex: 0 0 auto;
+  width: clamp(72px, 12vw, 120px);
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .vehicle-flow-heading {
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+
+  .vehicle-flow-heading > h1 {
+    font-size: clamp(1.2rem, 5vw, 1.6rem);
+  }
+
+  .vehicle-flow-illustration {
+    width: 76px;
+  }
+}
+
+@media (max-width: 360px) {
+  .vehicle-flow-illustration {
+    width: 60px;
+  }
+}
