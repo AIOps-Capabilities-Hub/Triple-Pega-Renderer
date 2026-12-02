@@ -2,6 +2,7 @@ import { useState, useEffect, useRef, useCallback } from "react";
 import "./App.css";
 import InspectionDemo from "./InspectionDemo";
 import PurchaseVehicleFlow from "./PurchaseVehicleFlow";
+import vehicleComparisonIllustration from "./assets/vehicle-comparison.svg";
 import MockModeApp from "./MockModeApp.jsx";
 import "./MockMode.css";
 
@@ -98,6 +99,19 @@ const VehicleComparisonTable = ({
 
   return (
     <div className="compare-table-wrapper">
+      <div className="vehicle-comparison-artwork">
+        <div>
+          <strong>Compare vehicle options</strong>
+          <p>Review the key specifications side by side before selecting</p>
+        </div>
+        <img
+          src={vehicleComparisonIllustration}
+          alt="Two vehicles shown side by side for comparison"
+          width="120"
+          height="80"
+          decoding="async"
+        />
+      </div>
       <table className="compare-table">
         <thead>
           <tr className="group-header-row">
